@@ -1,13 +1,14 @@
 {
   "name": "sentencje",
   "version": "1.0.0",
-  "description": "",
+  "description": "Serwer sentencji – laboratoria Node.js",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node --watch index.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Tomasz Krzysiak",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "module"
 }
